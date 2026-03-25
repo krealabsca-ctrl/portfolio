@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krealabs — Design & Development Studio</title>
+  <meta name="description" content="Krealabs — Diseño Web, Desarrollo Frontend, Backend & Apps Móviles" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Krealabs<span class="dot">.</span></div>
+    <div class="nav__links">
+      <a href="#work" class="nav__link">Trabajo</a>
+      <a href="#about" class="nav__link">Sobre mí</a>
+      <a href="#contact" class="nav__link">Contacto</a>
+    </div>
+    <div class="nav__menu" id="menuToggle" aria-label="Menú" role="button" tabindex="0">
+      <span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work" class="mobile-menu__link">Trabajo</a>
+    <a href="#about" class="mobile-menu__link">Sobre mí</a>
+    <a href="#contact" class="mobile-menu__link">Contacto</a>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero__tag">Disponible para proyectos</div>
+    <h1 class="hero__title">
+      <span class="hero__line">Krealabs</span>
+      <span class="hero__line hero__line--outline">Studio</span>
+    </h1>
+    <div class="hero__sub">
+      <p>Diseño Web &amp; Desarrollo</p>
+      <p>Frontend · Backend · Mobile</p>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+    <div class="hero__marquee" aria-hidden="true">
+      <div class="hero__marquee-track">
+        <span>UX Design</span><span>·</span><span>Frontend Dev</span><span>·</span>
+        <span>Backend Dev</span><span>·</span><span>Mobile Apps</span><span>·</span>
+        <span>UI Design</span><span>·</span><span>WordPress</span><span>·</span>
+        <span>UX Design</span><span>·</span><span>Frontend Dev</span><span>·</span>
+        <span>Backend Dev</span><span>·</span><span>Mobile Apps</span><span>·</span>
+        <span>UI Design</span><span>·</span><span>WordPress</span><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK SECTION -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Proyectos Web</h2>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="webapp">WebApp</button>
+      <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <article class="pg-item" data-cat="web"><a href="https://www.saintve.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fwww.saintve.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Saint VE" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Corporativo</span><h3 class="pg-title">Saint VE</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="http://fundahuntingtonzulia.org.ve/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/Fundacion.jpg" alt="Fundación Huntington" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Fundación</span><h3 class="pg-title">Fundación Huntington</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://tupisosincomisiones.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/TupisoSincomisiones.jpg" alt="Tu Piso Sin Comisiones" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Inmobiliaria</span><h3 class="pg-title">Tu Piso Sin Comisiones</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="http://catalinaortizarte.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=http%3A%2F%2Fcatalinaortizarte.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Catalina Ortiz Arte" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Arte</span><h3 class="pg-title">Catalina Ortiz Arte</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="http://techbgroup.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/TECH.jpg" alt="Tech Built Group" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Corporativo</span><h3 class="pg-title">Tech Built Group</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="http://smashcreativo.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/Smash.jpg" alt="Smash Creativo" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Agencia</span><h3 class="pg-title">Smash Creativo</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://mastervzla.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/master.jpg" alt="Master Venezuela" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web</span><h3 class="pg-title">Master Venezuela</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://servibird.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fservibird.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Servibird" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Servicios</span><h3 class="pg-title">Servibird</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://urbancoffee.bar/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/urban.jpg" alt="Urban Coffee Bar" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Gastronomía</span><h3 class="pg-title">Urban Coffee Bar</h3></div></a></article>
+      <article class="pg-item" data-cat="ecommerce"><a href="https://hotsweethome.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/hot.jpg" alt="Hot Sweet Home" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce</span><h3 class="pg-title">Hot Sweet Home</h3></div></a></article>
+      <article class="pg-item" data-cat="ecommerce"><a href="https://productoslafami.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/fami.jpg" alt="Productos La Fami" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce</span><h3 class="pg-title">Productos La Fami</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://dis-global.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fdis-global.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Disglobal" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Corporativo</span><h3 class="pg-title">Disglobal</h3></div></a></article>
+      <article class="pg-item pg-item--featured" data-cat="webapp"><a href="https://www.teamregatta.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fwww.teamregatta.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Team Regatta" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">WebApp · UX Design</span><h3 class="pg-title">Team Regatta</h3></div></a></article>
+      <article class="pg-item" data-cat="ecommerce"><a href="https://a16-shop.it/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/a16.jpg" alt="A16 Shop" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce · Italia</span><h3 class="pg-title">A16 Shop</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://conceptocaoba.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/caoba.jpg" alt="Concepto Caoba" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Diseño</span><h3 class="pg-title">Concepto Caoba</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://vittorioboi.it/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fvittorioboi.it%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Vittorioboi" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Italia</span><h3 class="pg-title">Vittorioboi</h3></div></a></article>
+      <article class="pg-item pg-item--featured" data-cat="webapp"><a href="https://app.palletized.net/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/palletized.png" alt="Palletized" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">WebApp · Inventario</span><h3 class="pg-title">Palletized</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://www.bonillazea.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fwww.bonillazea.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="Bonillazea" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web</span><h3 class="pg-title">Bonillazea</h3></div></a></article>
+      <article class="pg-item" data-cat="web"><a href="https://gnlglobal.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://api.microlink.io/?url=https%3A%2F%2Fgnlglobal.com%2F&screenshot=true&meta=false&embed=screenshot.url&waitFor=2000" alt="GNL Global" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Corporativo</span><h3 class="pg-title">GNL Global</h3></div></a></article>
+      <article class="pg-item" data-cat="webapp"><a href="http://www.pullmancosta.cl/web/costa" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://portfolio-c74be.web.app/img/paginas/pullman.jpg" alt="Pullman Costa" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">WebApp · Rastreo Satelital</span><h3 class="pg-title">Pullman Costa</h3></div></a></article>
+
+      <!-- ===== PROYECTOS DE RONALD2306.GITHUB.IO ===== -->
+      <article class="pg-item" data-cat="ecommerce"><a href="https://bimknauf.co/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-10.JPG" alt="Bimknauf" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Construcción</span><h3 class="pg-title">Bimknauf</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="http://www.stradauto.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-12.JPG" alt="Stradauto" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Automotriz</span><h3 class="pg-title">Stradauto</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="http://www.lanaufanlopintor.com/es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-13.JPG" alt="La Naufan Lopintor" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web</span><h3 class="pg-title">La Naufan Lopintor</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://www.solocruceros.barcelona/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-14.JPG" alt="Solo Cruceros Barcelona" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Turismo</span><h3 class="pg-title">Solo Cruceros Barcelona</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://www.develoop.net/es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-15.JPG" alt="Develoop" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Tecnología</span><h3 class="pg-title">Develoop</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://www.flowtravel.com.br/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-16.JPG" alt="Flow Travel" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Turismo</span><h3 class="pg-title">Flow Travel</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://24segons.es/es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-18.JPG" alt="24 Segons" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Deporte</span><h3 class="pg-title">24 Segons</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://acusticadecorativa.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-19.JPG" alt="Acústica Decorativa" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Decoración</span><h3 class="pg-title">Acústica Decorativa</h3></div></a></article>
+
+      <article class="pg-item" data-cat="ecommerce"><a href="https://www.audleyshoes.com/en/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-20.JPG" alt="Audley Shoes" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce · Moda</span><h3 class="pg-title">Audley Shoes</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://davidvalls.com/es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-21.JPG" alt="David Valls" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Portfolio</span><h3 class="pg-title">David Valls</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://idoctor.es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-22.JPG" alt="iDoctor" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Salud</span><h3 class="pg-title">iDoctor</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://perdomogallery.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-23.JPG" alt="Perdomo Gallery" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Arte</span><h3 class="pg-title">Perdomo Gallery</h3></div></a></article>
+
+      <article class="pg-item" data-cat="ecommerce"><a href="https://rzmarket.es/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-24.JPG" alt="RZ Market" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce</span><h3 class="pg-title">RZ Market</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://www.ifp.es/fp-barcelona" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-25.JPG" alt="IFP Barcelona" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Educación</span><h3 class="pg-title">IFP Barcelona</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://proarca.com.co/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-26.JPG" alt="Proarca" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Arquitectura</span><h3 class="pg-title">Proarca</h3></div></a></article>
+
+      <article class="pg-item" data-cat="ecommerce"><a href="https://chromessence.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-27.JPG" alt="Chromessence" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">E-commerce · Belleza</span><h3 class="pg-title">Chromessence</h3></div></a></article>
+
+      <article class="pg-item" data-cat="web"><a href="https://virtualremotepartner.com/" target="_blank" rel="noopener" class="pg-link"><div class="pg-img-wrap"><img src="https://ronald2306.github.io/assets/img/proyect-28.JPG" alt="Virtual Remote Partner" class="pg-img" loading="lazy"/><div class="pg-overlay"><span>Ver sitio ↗</span></div></div><div class="pg-info"><span class="pg-cat">Web · Servicios</span><h3 class="pg-title">Virtual Remote Partner</h3></div></a></article>
+
+    </div>
+  </section>
+
+  <section class="work work--apps" id="apps">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Apps Móviles</h2>
+    </div>
+    <div class="apps-grid">
+
+      <!-- App 1: Unired -->
+      <article class="app-card">
+        <div class="app-card__visual app-card__visual--logo" style="background:#0a0a0a;">
+          <div class="app-logo-wrap">
+            <img
+              src="https://play-lh.googleusercontent.com/F9AMeUTrrC8gPvKG_5m0gjDAIJ43cXzEMtRAEyrNQqjhZM5dTNrVD6pVaDndOqp5kdBp"
+              alt="Unired logo"
+              class="app-logo-img"
+              loading="lazy"
+            />
+            <span class="app-logo-name">Unired</span>
+          </div>
+        </div>
+        <div class="app-card__info">
+          <div class="app-card__header">
+            <img src="https://play-lh.googleusercontent.com/F9AMeUTrrC8gPvKG_5m0gjDAIJ43cXzEMtRAEyrNQqjhZM5dTNrVD6pVaDndOqp5kdBp" alt="Unired" class="app-icon-sm app-icon-sm--img" />
+            <div>
+              <h3 class="app-card__title">Unired</h3>
+              <span class="app-card__type">Fintech · Pagos</span>
+            </div>
+          </div>
+          <p class="app-card__desc">App de servicios financieros y pagos digitales. Gestión de cuentas, transferencias y pagos de servicios con seguridad bancaria.</p>
+          <div class="app-card__tags">
+            <span>Flutter</span><span>Dart</span><span>UX/UI</span><span>Fintech</span>
+          </div>
+          <div class="app-card__stores">
+            <a href="https://apps.apple.com/us/app/unired-money-transfers/id1547412944" target="_blank" rel="noopener" class="store-btn store-btn--apple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.39-1.32 2.76-2.54 3.99zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+              App Store
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=cl.unired.app" target="_blank" rel="noopener" class="store-btn store-btn--google">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 001.94-.21l11.34-6.55-2.6-2.6-10.68 9.36zM.5 1.1A2 2 0 000 2.5v19a2 2 0 00.5 1.4l.07.07 10.64-10.64v-.25L.57 1.03.5 1.1zM20.32 10.5l-3.04-1.76-2.9 2.9 2.9 2.9 3.06-1.77a2 2 0 000-3.27zM5.12.45L16.46 7 13.86 9.6 3.18.24A2 2 0 005.12.45z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- App 2: Tricard -->
+      <article class="app-card">
+        <div class="app-card__visual app-card__visual--logo" style="background:#0a0a0a;">
+          <div class="app-logo-wrap">
+            <img
+              src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/2d/5e/bc2d5e15-95e5-c5dc-d310-b7c70f974b17/Placeholder.mill/1200x630wa.jpg"
+              alt="Tricard Mi Tricot Visa logo"
+              class="app-logo-img app-logo-img--wide"
+              loading="lazy"
+            />
+            <span class="app-logo-name">Tricard · Mi Tricot Visa</span>
+          </div>
+        </div>
+        <div class="app-card__info">
+          <div class="app-card__header">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/2d/5e/bc2d5e15-95e5-c5dc-d310-b7c70f974b17/Placeholder.mill/1200x630wa.jpg" alt="Tricard" class="app-icon-sm app-icon-sm--img app-icon-sm--wide" />
+            <div>
+              <h3 class="app-card__title">Tricard App</h3>
+              <span class="app-card__type">Loyalty · Tarjeta</span>
+            </div>
+          </div>
+          <p class="app-card__desc">App de tarjeta de crédito Tricot Visa. Gestión de cuenta, pagos, avances en efectivo y control de beneficios exclusivos.</p>
+          <div class="app-card__tags">
+            <span>React Native</span><span>Node.js</span><span>UX/UI</span><span>Fintech</span>
+          </div>
+          <div class="app-card__stores">
+            <a href="https://apps.apple.com/us/app/mi-tricot-visa/id1467197496" target="_blank" rel="noopener" class="store-btn store-btn--apple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.39-1.32 2.76-2.54 3.99zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+              App Store
+            </a>
+            <a href="https://www.tricard.cl/index.php/descargar-app/" target="_blank" rel="noopener" class="store-btn store-btn--google">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 001.94-.21l11.34-6.55-2.6-2.6-10.68 9.36zM.5 1.1A2 2 0 000 2.5v19a2 2 0 00.5 1.4l.07.07 10.64-10.64v-.25L.57 1.03.5 1.1zM20.32 10.5l-3.04-1.76-2.9 2.9 2.9 2.9 3.06-1.77a2 2 0 000-3.27zM5.12.45L16.46 7 13.86 9.6 3.18.24A2 2 0 005.12.45z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- App 3: Estacionate+ -->
+      <article class="app-card">
+        <div class="app-card__visual app-card__visual--logo" style="background:#0a0a0a;">
+          <div class="app-logo-wrap">
+            <div class="app-logo-svg-wrap" style="background:linear-gradient(135deg,#1db954,#00c853); border-radius:28px; width:120px; height:120px; display:flex; align-items:center; justify-content:center; box-shadow:0 20px 60px rgba(29,185,84,0.4);">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="28" r="14" stroke="#012d0f" stroke-width="3" fill="none"/>
+                <circle cx="32" cy="28" r="6" fill="#012d0f"/>
+                <path d="M32 42 L32 56" stroke="#012d0f" stroke-width="3" stroke-linecap="round"/>
+                <text x="32" y="32" text-anchor="middle" font-size="8" font-weight="900" fill="#012d0f" font-family="sans-serif">P</text>
+                <path d="M18 56 Q32 44 46 56" stroke="#012d0f" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <text x="50" y="14" text-anchor="middle" font-size="11" font-weight="900" fill="#012d0f" font-family="sans-serif">+</text>
+              </svg>
+            </div>
+            <span class="app-logo-name">Estacionate +</span>
+          </div>
+        </div>
+        <div class="app-card__info">
+          <div class="app-card__header">
+            <div class="app-icon-sm" style="background:linear-gradient(135deg,#1db954,#00c853); border-radius:10px; display:flex; align-items:center; justify-content:center;">
+              <svg width="22" height="22" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="26" r="12" stroke="#012d0f" stroke-width="4" fill="none"/><circle cx="32" cy="26" r="5" fill="#012d0f"/><path d="M32 38 L32 50" stroke="#012d0f" stroke-width="4" stroke-linecap="round"/><path d="M20 50 Q32 42 44 50" stroke="#012d0f" stroke-width="3" stroke-linecap="round" fill="none"/><text x="48" y="16" font-size="16" font-weight="900" fill="#012d0f" font-family="sans-serif">+</text></svg>
+            </div>
+            <div>
+              <h3 class="app-card__title">Estacionate +</h3>
+              <span class="app-card__type">Maps · Parking</span>
+            </div>
+          </div>
+          <p class="app-card__desc">Encuentra y reserva espacios de estacionamiento en tiempo real. Mapas integrados, pagos digitales y notificaciones push.</p>
+          <div class="app-card__tags">
+            <span>Flutter</span><span>Google Maps</span><span>Firebase</span><span>Geolocation</span>
+          </div>
+          <div class="app-card__stores">
+            <a href="#" class="store-btn store-btn--apple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.39-1.32 2.76-2.54 3.99zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+              App Store
+            </a>
+            <a href="#" class="store-btn store-btn--google">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 001.94-.21l11.34-6.55-2.6-2.6-10.68 9.36zM.5 1.1A2 2 0 000 2.5v19a2 2 0 00.5 1.4l.07.07 10.64-10.64v-.25L.57 1.03.5 1.1zM20.32 10.5l-3.04-1.76-2.9 2.9 2.9 2.9 3.06-1.77a2 2 0 000-3.27zM5.12.45L16.46 7 13.86 9.6 3.18.24A2 2 0 005.12.45z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- App 4: Venezuela News -->
+      <article class="app-card">
+        <div class="app-card__visual app-card__visual--logo" style="background:#0a0a0a;">
+          <div class="app-logo-wrap">
+            <img
+              src="https://play-lh.googleusercontent.com/WGH99F5u8hlWngVHPTzA3bCmfGuG1TFowe7jtZIbDuGaxzYlHETRfhT2FaRfBGxjzCJZ"
+              alt="Venezuela News App logo"
+              class="app-logo-img"
+              loading="lazy"
+            />
+            <span class="app-logo-name">Venezuela News App</span>
+          </div>
+        </div>
+        <div class="app-card__info">
+          <div class="app-card__header">
+            <img src="https://play-lh.googleusercontent.com/WGH99F5u8hlWngVHPTzA3bCmfGuG1TFowe7jtZIbDuGaxzYlHETRfhT2FaRfBGxjzCJZ" alt="Venezuela News App" class="app-icon-sm app-icon-sm--img" />
+            <div>
+              <h3 class="app-card__title">Venezuela News App</h3>
+              <span class="app-card__type">News · Noticias</span>
+            </div>
+          </div>
+          <p class="app-card__desc">Agregador de noticias venezolanas en tiempo real. Más de 40 fuentes, categorías, modo offline y notificaciones de última hora.</p>
+          <div class="app-card__tags">
+            <span>React Native</span><span>REST API</span><span>Redux</span><span>Push Notifications</span>
+          </div>
+          <div class="app-card__stores">
+            <a href="https://itunes.apple.com/app/id6747115059" target="_blank" rel="noopener" class="store-btn store-btn--apple">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.39-1.32 2.76-2.54 3.99zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+              App Store
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.venezuelanewses.app" target="_blank" rel="noopener" class="store-btn store-btn--google">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 001.94-.21l11.34-6.55-2.6-2.6-10.68 9.36zM.5 1.1A2 2 0 000 2.5v19a2 2 0 00.5 1.4l.07.07 10.64-10.64v-.25L.57 1.03.5 1.1zM20.32 10.5l-3.04-1.76-2.9 2.9 2.9 2.9 3.06-1.77a2 2 0 000-3.27zM5.12.45L16.46 7 13.86 9.6 3.18.24A2 2 0 005.12.45z"/></svg>
+              Google Play
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Sobre mí</h2>
+    </div>
+    <div class="about__grid">
+      <div class="about__text">
+        <p class="about__lead">Somos Krealabs, un estudio de diseño y desarrollo con pasión por crear experiencias digitales que combinan estética y funcionalidad.</p>
+        <p>Trabajamos en el cruce entre diseño e ingeniería, construyendo productos que se ven bien y funcionan mejor. Desde interfaces web hasta apps móviles, nos enfocamos en cada detalle.</p>
+        <p>Con más de 6 años de experiencia y proyectos en Venezuela, España, Colombia, Chile, EEUU, República Dominicana, Italia y Eslovenia.</p>
+        <p class="about__quote">✈️ Viviendo, aprendiendo y subiendo de nivel un día a la vez.</p>
+      </div>
+      <div class="about__skills">
+        <div class="skills-col">
+          <h4>Diseño</h4>
+          <ul>
+            <li>UX / UI Design</li>
+            <li>Figma</li>
+            <li>Sketch</li>
+            <li>Webflow</li>
+            <li>Branding</li>
+          </ul>
+        </div>
+        <div class="skills-col">
+          <h4>Frontend</h4>
+          <ul>
+            <li>HTML5 / CSS3</li>
+            <li>React / Next.js</li>
+            <li>Angular / Vue.js</li>
+            <li>Gatsby / GraphQL</li>
+            <li>Sass / Bootstrap</li>
+          </ul>
+        </div>
+        <div class="skills-col">
+          <h4>Mobile &amp; Backend</h4>
+          <ul>
+            <li>Flutter / Dart</li>
+            <li>React Native</li>
+            <li>Node.js / Express</li>
+            <li>Firebase / WordPress</li>
+            <li>PHP / Codeigniter</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Contacto</h2>
+    </div>
+    <div class="contact__content">
+      <p class="contact__lead">¿Tienes un proyecto en mente? Hablemos.</p>
+      <a href="mailto:ronaldplazae95@gmail.com" class="contact__email">
+        ronaldplazae95@gmail.com
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div class="contact__links">
+        <a href="https://github.com/ronald2306" target="_blank" rel="noopener" class="contact__social">GitHub</a>
+        <a href="https://ronald2306.github.io/" target="_blank" rel="noopener" class="contact__social">Portfolio v1</a>
+        <a href="https://portfolio-c74be.web.app/" target="_blank" rel="noopener" class="contact__social">Portfolio v2</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2026 Krealabs</span>
+    <span>Diseñado &amp; Desarrollado con ♥</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
